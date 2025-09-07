@@ -1,0 +1,29 @@
+C:\Users\videl\OneDrive\Escritorio\TP biblio\web_biblio\tp_biblio\ad_biblio\bin\Debug\ad_biblio.dll
+C:\Users\videl\OneDrive\Escritorio\TP biblio\web_biblio\tp_biblio\ad_biblio\bin\Debug\ad_biblio.pdb
+C:\Users\videl\OneDrive\Escritorio\TP biblio\web_biblio\tp_biblio\ad_biblio\bin\Debug\ad_biblio.xml
+C:\Users\videl\OneDrive\Escritorio\TP biblio\web_biblio\tp_biblio\ad_biblio\obj\Debug\ad_biblio.Resources.resources
+C:\Users\videl\OneDrive\Escritorio\TP biblio\web_biblio\tp_biblio\ad_biblio\obj\Debug\ad_biblio.vbproj.GenerateResource.Cache
+C:\Users\videl\OneDrive\Escritorio\TP biblio\web_biblio\tp_biblio\ad_biblio\obj\Debug\ad_biblio.dll
+C:\Users\videl\OneDrive\Escritorio\TP biblio\web_biblio\tp_biblio\ad_biblio\obj\Debug\ad_biblio.xml
+C:\Users\videl\OneDrive\Escritorio\TP biblio\web_biblio\tp_biblio\ad_biblio\obj\Debug\ad_biblio.pdb
+C:\Users\videl\OneDrive\Escritorio\TP biblio\web_biblio\tp_biblio\ad_biblio\obj\Debug\ad_biblio.vbproj.AssemblyReference.cache
+C:\Users\videl\OneDrive\Escritorio\TP biblio\web_biblio\tp_biblio\ad_biblio\obj\Debug\ad_biblio.vbproj.CoreCompileInputs.cache
+C:\Users\videl\OneDrive\Escritorio\TP biblio\web_biblio\tp_biblio\ad_biblio\obj\Debug\ad_biblio.vbproj.Up2Date
+C:\Users\videl\OneDrive\Escritorio\Tp main\web_biblio\tp_biblio\ad_biblio\bin\Debug\ad_biblio.dll
+C:\Users\videl\OneDrive\Escritorio\Tp main\web_biblio\tp_biblio\ad_biblio\bin\Debug\ad_biblio.pdb
+C:\Users\videl\OneDrive\Escritorio\Tp main\web_biblio\tp_biblio\ad_biblio\bin\Debug\ad_biblio.xml
+C:\Users\videl\OneDrive\Escritorio\Tp main\web_biblio\tp_biblio\ad_biblio\obj\Debug\ad_biblio.vbprojResolveAssemblyReference.cache
+C:\Users\videl\OneDrive\Escritorio\Tp main\web_biblio\tp_biblio\ad_biblio\obj\Debug\ad_biblio.Resources.resources
+C:\Users\videl\OneDrive\Escritorio\Tp main\web_biblio\tp_biblio\ad_biblio\obj\Debug\ad_biblio.vbproj.GenerateResource.Cache
+C:\Users\videl\OneDrive\Escritorio\Tp main\web_biblio\tp_biblio\ad_biblio\obj\Debug\ad_biblio.dll
+C:\Users\videl\OneDrive\Escritorio\Tp main\web_biblio\tp_biblio\ad_biblio\obj\Debug\ad_biblio.xml
+C:\Users\videl\OneDrive\Escritorio\Tp main\web_biblio\tp_biblio\ad_biblio\obj\Debug\ad_biblio.pdb
+C:\Users\videl\OneDrive\Escritorio\Superior\segundo año\Programacion 2\Tp main\web_biblio\tp_biblio\ad_biblio\bin\Debug\ad_biblio.dll
+C:\Users\videl\OneDrive\Escritorio\Superior\segundo año\Programacion 2\Tp main\web_biblio\tp_biblio\ad_biblio\bin\Debug\ad_biblio.pdb
+C:\Users\videl\OneDrive\Escritorio\Superior\segundo año\Programacion 2\Tp main\web_biblio\tp_biblio\ad_biblio\bin\Debug\ad_biblio.xml
+C:\Users\videl\OneDrive\Escritorio\Superior\segundo año\Programacion 2\Tp main\web_biblio\tp_biblio\ad_biblio\obj\Debug\ad_biblio.vbprojResolveAssemblyReference.cache
+C:\Users\videl\OneDrive\Escritorio\Superior\segundo año\Programacion 2\Tp main\web_biblio\tp_biblio\ad_biblio\obj\Debug\ad_biblio.Resources.resources
+C:\Users\videl\OneDrive\Escritorio\Superior\segundo año\Programacion 2\Tp main\web_biblio\tp_biblio\ad_biblio\obj\Debug\ad_biblio.vbproj.GenerateResource.Cache
+C:\Users\videl\OneDrive\Escritorio\Superior\segundo año\Programacion 2\Tp main\web_biblio\tp_biblio\ad_biblio\obj\Debug\ad_biblio.dll
+C:\Users\videl\OneDrive\Escritorio\Superior\segundo año\Programacion 2\Tp main\web_biblio\tp_biblio\ad_biblio\obj\Debug\ad_biblio.xml
+C:\Users\videl\OneDrive\Escritorio\Superior\segundo año\Programacion 2\Tp main\web_biblio\tp_biblio\ad_biblio\obj\Debug\ad_biblio.pdb

@@ -1,0 +1,20 @@
+﻿.whatsapp-button {
+        background-color: #25D366;
+        color: white;
+        border: none;
+        padding: 0px 20px;
+        font-size: 16px;
+        cursor: pointer;
+        border-radius: 20px;
+        display: flex;
+        align-items: center;
+        margin-top: 120px;
+    }
+
+    .whatsapp-button img {
+        margin-right: 10px;
+    }
+
+    .whatsapp-button:hover {
+        background-color: #1EBE5D;
+    }

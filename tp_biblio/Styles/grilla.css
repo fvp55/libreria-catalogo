@@ -1,0 +1,53 @@
+﻿.mi-grilla {
+    border-collapse: collapse;
+    width: 99%;
+}
+
+.mi-grilla th, .mi-grilla td {
+    padding: 17px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.mi-grilla th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+}
+
+.mi-grilla td {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    vertical-align: top;
+}
+
+.mi-grilla th:nth-child(1), .mi-grilla td:nth-child(1) {
+    width: 5%;
+}
+
+.mi-grilla th:nth-child(2), .mi-grilla td:nth-child(2) {
+    width: 25%;
+}
+
+.mi-grilla th:nth-child(6), .mi-grilla td:nth-child(6) {
+    width: 20%;
+    text-align: right;
+}
+
+.mi-grilla th:nth-child(7), .mi-grilla td:nth-child(7) {
+    width: 25%;
+    text-align: center;
+}
+
+.mi-grilla td img {
+    max-width: 100px;
+    max-height: 100px;
+    object-fit: contain;
+}
+
+.mi-grilla tr:hover {
+    background-color: #f5f5f5;
+}
+
+.mi-grilla td {
+    white-space: pre-wrap;
+}
